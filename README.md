@@ -200,13 +200,13 @@ Weighted F1-score is the primary metric due to class imbalance across all datase
 
 Developed as part of Computing Science Studio 2 (41079), UTS, Semester 1 2025.
 
-| Name | Student ID |
-|---|---|
-| Mursal Niazy | 25347321 |
-| Mehtaz Hasan | 24561944 |
-| Petar Damnjanovic Yanase | 25461359 |
-| Muhammedh Amri Zuhair | 14572580 |
-| Pelise Milford | 24660767 |
+| Name |
+|---|
+| Mursal Niazy |
+| Mehtaz Hasan |
+| Petar Damnjanovic Yanase |
+| [Muhammedh Amri Zuhair](https://www.linkedin.com/in/amri-zuhair-227071334/) |
+| Pelise Milford |
 
 ---
 
