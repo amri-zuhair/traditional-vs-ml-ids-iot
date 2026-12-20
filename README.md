@@ -202,7 +202,7 @@ Developed as part of Computing Science Studio 2 (41079), UTS, Semester 1 2025.
 
 | Name |
 |---|
-| Mursal Niazy |
+| Anonymous Contributor |
 | Mehtaz Hasan |
 | Petar Damnjanovic Yanase |
 | [Muhammedh Amri Zuhair](https://www.linkedin.com/in/amri-zuhair-227071334/) |
